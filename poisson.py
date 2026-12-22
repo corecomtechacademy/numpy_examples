@@ -2,5 +2,6 @@
 import numpy as np
 import math
 
-avg = 1.2
-print(round(avg ** 3 * np.exp(-avg) / math.factorial(3), 2))
+average = 1.2
+x = 3
+print(round((average ** x) * np.exp(-average) / math.factorial(x), 2 ))
